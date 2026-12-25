@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const age=$('#age');$$('.yr').forEach(e=>e.textContent=new Date().getFullYear());let ok;try{ok=localStorage.getItem('age')}catch(e){}
-if(!ok){age.showModal();age.oncancel=e=>e.preventDefault()}
+// age popup band
 $('#yes').onclick=()=>{try{localStorage.setItem('age',1)}catch(e){}age.close()};
 $('#mb').onclick=e=>e.currentTarget.setAttribute('aria-expanded',$('#m').classList.toggle('open'));
 $$('[data-d]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.d).showModal());
