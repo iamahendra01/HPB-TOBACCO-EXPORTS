@@ -38,3 +38,8 @@ dialog{z-index:10}dialog h3{margin-top:18px;color:#7A4E2D}dialog ol{padding-left
 
 
 .hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+
+.founders .half > img{border:1px solid #C2A15A;padding:8px;border-radius:14px}
+.founders .names h3{font-size:28px;padding:16px 0;margin:0;border-bottom:1px solid #C2A15A77}
+@media(max-width:900px){.founders .names h3{font-size:23px}}
