@@ -36,5 +36,4 @@ dialog{z-index:10}dialog h3{margin-top:18px;color:#7A4E2D}dialog ol{padding-left
 @media(prefers-reduced-motion:reduce){.leaf{display:none}*{transition:none!important}}
 
 
-.hero:after{display:none}
-.hero h1,.hero small{text-shadow:0 2px 12px #000}
+
